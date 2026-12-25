@@ -184,16 +184,15 @@ const List<Destination> destinations = [
   ),
   Destination(
     id: 'mekong-ramsar-wetlands',
-    name: 'Mekong Ramsar Wetlands',
+    name: 'Mekong Flooded Forest of Stung Treng',
     provinceId: 'stung-treng',
     categories: [DestCategory.rivers, DestCategory.waterfalls],
     shortDescription: 'Flooded Mekong wetlands and the Sopheakmit waterfall.',
     attractions: ['Mekong Ramsar flooded wetlands', 'Sopheakmit waterfall'],
     landscape: 'Mekong river islands and wetlands.',
     significance: 'Upper Mekong River corridor.',
-    images: [],
-    photoSource: 'vivutravel.com',
-    photoNote: 'No photo yet: the supplied image did not load in your PDF. Add stung-treng.jpg to show it.',
+    images: ['${_p}stung-treng.jpg'],
+    photoSource: 'supplied by you',
   ),
   Destination(
     id: 'koh-paen-bamboo-bridge',
@@ -242,7 +241,6 @@ const List<Destination> destinations = [
     significance: 'Ba Phnom is a sacred hill.',
     images: ['${_p}prey-veng-svay-rieng.jpg'],
     photoSource: 'istockphoto.com',
-    photoNote: 'This photo is shared with Svay Rieng in your guide (one image for both provinces).',
   ),
   Destination(
     id: 'svay-rieng-paddies',
@@ -253,9 +251,8 @@ const List<Destination> destinations = [
     attractions: ['Waiko River meanders', 'Coconut dance heritage', 'Emerald rice paddies'],
     landscape: 'Southeastern lowland plains.',
     significance: 'Coconut dance heritage.',
-    images: ['${_p}prey-veng-svay-rieng.jpg'],
-    photoSource: 'istockphoto.com',
-    photoNote: 'This photo is shared with Prey Veng in your guide (one image for both provinces).',
+    images: ['${_p}svay-rieng.jpg'],
+    photoSource: 'supplied by you',
   ),
   Destination(
     id: 'bokor-hill-station',
@@ -317,9 +314,8 @@ const List<Destination> destinations = [
     attractions: ['Phnom Kravanh range', 'Kampong Luong floating village', 'Marble craft'],
     landscape: 'Cardamom mountain river forest.',
     significance: 'Marble craft tradition and the Kampong Luong floating village.',
-    images: [],
-    photoSource: 'vivutravel.com',
-    photoNote: 'No photo yet: the supplied image did not load in your PDF. Add pursat.jpg to show it.',
+    images: ['${_p}pursat.jpg'],
+    photoSource: 'supplied by you',
   ),
 ];
 

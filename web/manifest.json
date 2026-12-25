@@ -1,11 +1,11 @@
 {
-    "name": "explore_cambodia",
-    "short_name": "explore_cambodia",
+    "name": "Explore Cambodia",
+    "short_name": "Explore Cambodia",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Discover Cambodia’s 25 provinces and famous places.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
